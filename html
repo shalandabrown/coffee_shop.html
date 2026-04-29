@@ -1,0 +1,127 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+ <meta charset="UTF-8"> 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ <title>Java Haven</title> 
+ <link rel="stylesheet" href="style.css"> 
+
+<style> 
+
+   .container{ 
+
+      display: grid; 
+
+      font-family: sans-serif; 
+
+      grid-template-columns: 200px 1fr 200px 1fr; 
+
+      grid-template-areas: 
+
+        “header header header header 
+
+        “nav main . .” 
+
+        “footer footer footer footer”; 
+
+      gap: 20px; 
+
+} 
+
+body { 
+
+font-family: sans-serif; 
+
+margin: 0; 
+
+} 
+
+header { 
+
+background: lightblue; 
+
+height: 100px; 
+
+} 
+
+footer { 
+
+border-radius; 5px; 
+
+padding: 10px; 
+
+background: lightblue; 
+
+color: black 
+
+text-align: center; 
+
+} 
+
+</style> 
+</head> 
+<body> 
+ <header class="header"> 
+   <h1>Java Haven</h1> 
+   <p>Your daily dose of caffeine and comfort.</p> 
+ </header> 
+  
+ <nav class="nav"> 
+   <ul> 
+     <li><a href="#menu">Menu</a></li> 
+     <li><a href="#about">About Us</a></li> 
+     <li><a href="#contact">Contact</a></li> 
+   </ul> 
+ </nav> 
+  
+ <main class="main-content"> 
+   <h2>Featured Coffees</h2> 
+   <div class="flex-container"> 
+     <div class="flex-item">Espresso</div> 
+     <div class="flex-item">Cappuccino</div> 
+     <div class="flex-item">Latte</div> 
+     <div class="flex-item">Mocha</div>   
+
+<style> 
+
+.featured-container { 
+
+  display: flex; 
+
+  justify-content: space around; 
+
+  gap: 20px; 
+
+  flex-wrap: wrap; 
+
+  padding; 20px; 
+
+} 
+
+.coffee-item { 
+
+ flex: 1 1 200px; 
+
+ max-width: 300px; 
+
+ border: 1px solid #ddd; 
+
+ border-radius: 8px; 
+
+ text-align: center; 
+
+ padding: 15px; 
+
+ background-color: #fff 
+
+} 
+
+</style> 
+   </div> 
+ </main> 
+  
+ <footer class="footer"> 
+   <p>&copy; 2025 Java Haven. All Rights Reserved.</p> 
+ </footer> 
+</body> 
+</html> 
